@@ -1,7 +1,7 @@
-- 👋 Hi, I’m @LuxArch
+- 👋 Hi, I’m Lux 
 - 👀 I’m interested in coding
-- 🌱 I’m currently learning coding
-- 💞️ I’m looking to collaborate on coding
+- 🌱 I’m currently learning a snake language 
+- 🌱 Current goal: Make code work on the first try (still waiting).
 
 
 <!---
